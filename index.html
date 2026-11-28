@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Liam Njoki's professional portfolio showcasing web development, programming, database management and IT skills.">
+    <title>Liam Njoki | IT & Web Development Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .project-image.has-screenshot {
+            position: relative;
+            overflow: hidden;
+            padding: 0;
+            min-height: 260px;
+            background: #101621;
+        }
+
+        .project-image.has-screenshot .project-screenshot {
+            display: block;
+            width: 100%;
+            height: 260px;
+            object-fit: contain;
+            object-position: center;
+            background: #080b12;
+        }
+
+        .project-image.has-screenshot .project-number {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            z-index: 2;
+            padding: 7px 10px;
+            border-radius: 5px;
+            background: rgba(8, 11, 18, 0.88);
+            color: #f4f6fb;
+        }
+
+        .cv-download {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 12px 22px;
+            border: 1px solid #65e6c2;
+            border-radius: 6px;
+            color: #65e6c2;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s ease;
+        }
+
+        .cv-download:hover {
+            background: #65e6c2;
+            color: #080b12;
+        }
+
+        @media (max-width: 600px) {
+            .project-image.has-screenshot,
+            .project-image.has-screenshot .project-screenshot {
+                min-height: 220px;
+                height: 220px;
+            }
+        }
+    </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="#home" class="logo">L<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact" class="nav-contact">Contact Me ↗</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero section" id="home">
+    <div class="container hero-grid">
+
+        <div class="hero-content">
+
+            <div class="availability">
+                <span class="status-dot"></span>
+                OPEN TO OPPORTUNITIES
+            </div>
+
+            <p class="eyebrow">HELLO, I'M LIAM NJOKI</p>
+
+            <h1>
+                Building digital<br>
+                experiences that<br>
+                <span>make a difference.</span>
+            </h1>
+
+            <p class="hero-description">
+                I'm an aspiring IT professional interested in web development,
+                software development, database management and practical technology solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">Explore My Work ↗</a>
+
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+
+                <a href="Liam_Njoki_CV.pdf" download class="btn btn-primary">
+                    Download My CV ↓
+                </a>
+            </div>
+
+            <div class="hero-social">
+                <span>BASED IN KENYA</span>
+                <span class="social-line"></span>
+                <span>TECHNOLOGY • CREATIVITY • INNOVATION</span>
+            </div>
+
+        </div>
+
+        <div class="hero-visual">
+            <div class="visual-glow"></div>
+
+            <div class="profile-card">
+
+                <div class="card-top">
+                    <span>PERSONAL PROFILE</span>
+                    <span class="card-indicator">●</span>
+                </div>
+
+                <div class="profile-symbol">L<span>.</span></div>
+
+                <h2>Developer in<br>the making.</h2>
+
+                <p>Learning. Creating. Improving.</p>
+
+                <div class="card-divider"></div>
+
+                <div class="profile-info">
+                    <span>FOCUS AREAS</span>
+                    <strong>Web Development</strong>
+                    <strong>Programming</strong>
+                    <strong>Database Systems</strong>
+                    <strong>IT Support</strong>
+                </div>
+
+                <div class="card-footer">
+                    <span>PORTFOLIO / 2026</span>
+                    <span>KENYA 🇰🇪</span>
+                </div>
+
+            </div>
+
+            <div class="floating-tag tag-one">HTML / CSS</div>
+            <div class="floating-tag tag-two">C / C++</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- INTRO STRIP -->
+<section class="intro-strip">
+    <div class="container strip-content">
+        <span>CURIOUS MIND</span>
+        <span>✳</span>
+        <span>PROBLEM SOLVER</span>
+        <span>✳</span>
+        <span>CONTINUOUS LEARNER</span>
+        <span>✳</span>
+        <span>TECH ENTHUSIAST</span>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">01 / ABOUT ME</p>
+            <h2>Getting to know <span>me.</span></h2>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-mark">
+                <div class="big-mark">L<span>.</span></div>
+                <p>Driven by curiosity.<br>Motivated by possibilities.</p>
+            </div>
+
+            <div class="about-text">
+
+                <h3>Technology is more than a subject. It's a way to solve problems.</h3>
+
+                <p>
+                    My name is Liam Njoki, an Information Technology student
+                    at Murang'a University of Technology, developing practical
+                    skills in website creation, programming, database management
+                    and computer support.
+                </p>
+
+                <p>
+                    Through hands-on projects, I enjoy turning ideas into working
+                    digital solutions. My experience includes building websites,
+                    developing database systems and experimenting with software applications.
+                </p>
+
+                <p>
+                    I am eager to gain professional experience, learn from experienced
+                    teams and contribute to meaningful technology projects.
+                </p>
+
+                <a href="#contact" class="text-link">Let's work together ↗</a>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section class="section skills-section" id="skills">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">02 / MY CAPABILITIES</p>
+            <h2>Skills I'm <span>developing.</span></h2>
+
+            <p class="section-description">
+                A growing collection of practical technical abilities and professional strengths.
+            </p>
+        </div>
+
+        <div class="skills-grid">
+
+            <article class="skill-card">
+                <div class="skill-icon">01</div>
+                <h3>Web Development</h3>
+                <p>Creating and styling responsive websites.</p>
+                <div class="skill-tags">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">02</div>
+                <h3>Programming</h3>
+                <p>Developing logical thinking and software solutions.</p>
+                <div class="skill-tags">
+                    <span>C</span><span>C++</span><span>Problem Solving</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">03</div>
+                <h3>Database Management</h3>
+                <p>Designing and working with structured databases.</p>
+                <div class="skill-tags">
+                    <span>MySQL</span><span>SQL</span><span>Database Design</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">04</div>
+                <h3>IT Support</h3>
+                <p>Developing practical computer troubleshooting skills.</p>
+                <div class="skill-tags">
+                    <span>Windows</span><span>Troubleshooting</span><span>Computer Basics</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">05</div>
+                <h3>Digital Design</h3>
+                <p>Exploring visual communication and digital branding.</p>
+                <div class="skill-tags">
+                    <span>Graphic Design</span><span>Branding</span><span>Posters</span>
+                </div>
+            </article>
+
+            <article class="skill-card">
+                <div class="skill-icon">06</div>
+                <h3>Productivity Tools</h3>
+                <p>Creating and managing professional digital documents.</p>
+                <div class="skill-tags">
+                    <span>MS Word</span><span>Excel</span><span>PowerPoint</span>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="section" id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">03 / SELECTED WORK</p>
+            <h2>Projects I've <span>built.</span></h2>
+
+            <p class="section-description">
+                Practical work that demonstrates my learning, creativity and problem-solving approach.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card featured-project">
+
+                <div class="project-image project-nexora has-screenshot">
+                    <img class="project-screenshot"
+                         src="nexora-digital-website.jpg"
+                         alt="Screenshot of the Nexora Digital website"
+                         loading="lazy">
+
+                    <span class="project-number">PROJECT 01</span>
+                </div>
+
+                <div class="project-details">
+
+                    <div class="project-meta">
+                        <span>WEB DEVELOPMENT</span>
+                        <span>2026</span>
+                    </div>
+
+                    <h3>Nexora Digital Website</h3>
+
+                    <p>
+                        A digital business website created to present services,
+                        showcase projects and make it easy for potential clients to get in touch.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <article class="project-card">
+
+                <div class="project-image project-library has-screenshot">
+                    <img class="project-screenshot"
+                         src="library-management-system.jpg"
+                         alt="Screenshot of the Campus Library Management System running in the console"
+                         loading="lazy">
+
+                    <span class="project-number">PROJECT 02</span>
+                </div>
+
+                <div class="project-details">
+
+                    <div class="project-meta">
+                        <span>APPLICATION DEVELOPMENT</span>
+                        <span>2026</span>
+                    </div>
+
+                    <h3>Campus Library Management System</h3>
+
+                    <p>
+                        A console-based library application for managing books,
+                        students and library activities, supported by database concepts.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>C++</span>
+                        <span>Programming Logic</span>
+                        <span>Library Records</span>
+                    </div>
+
+                </div>
+            </article>
+
+            <article class="project-card">
+
+                <div class="project-image project-game has-screenshot">
+                    <img class="project-screenshot"
+                         src="dungeonquest-game.jpg"
+                         alt="Screenshot of DungeonQuest showing gameplay and combat"
+                         loading="lazy">
+
+                    <span class="project-number">PROJECT 03</span>
+                </div>
+
+                <div class="project-details">
+
+                    <div class="project-meta">
+                        <span>SOFTWARE DEVELOPMENT</span>
+                        <span>2026</span>
+                    </div>
+
+                    <h3>DungeonQuest</h3>
+
+                    <p>
+                        A C and C++ game development project exploring game logic,
+                        player choices, combat systems and interactive gameplay.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>Code::Blocks</span>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="section education-section" id="education">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">04 / EDUCATION</p>
+            <h2>My learning <span>journey.</span></h2>
+
+            <p class="section-description">
+                My academic journey and the foundation behind my interest in technology.
+            </p>
+        </div>
+
+        <div class="education-timeline">
+
+            <article class="education-card timeline-item">
+
+                <div class="education-icon">01</div>
+
+                <div class="education-content">
+
+                    <span class="education-label">CURRENT EDUCATION</span>
+
+                    <h3>Murang'a University of Technology</h3>
+
+                    <p class="education-course">Information Technology</p>
+
+                    <p>
+                        Currently pursuing studies in Information Technology,
+                        building academic knowledge and practical skills in computing
+                        and digital technology.
+                    </p>
+
+                    <span class="education-note">University Education • Kenya</span>
+
+                </div>
+            </article>
+
+            <article class="education-card timeline-item">
+
+                <div class="education-icon">02</div>
+
+                <div class="education-content">
+
+                    <span class="education-label">COMPLETED • 2024</span>
+
+                    <h3>Githumu Boys High School</h3>
+
+                    <p class="education-course">Secondary Education</p>
+
+                    <p>
+                        Completed secondary school education and sat for the
+                        Kenya Certificate of Secondary Education (KCSE) in 2024.
+                    </p>
+
+                    <span class="education-note">Murang'a County, Kenya</span>
+
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+<!-- STRENGTHS -->
+<section class="section strengths-section">
+    <div class="container strengths-grid">
+
+        <div>
+            <p class="eyebrow">05 / BEYOND TECHNICAL SKILLS</p>
+            <h2>What I bring<br>to the <span>table.</span></h2>
+        </div>
+
+        <div class="strength-list">
+            <div><span>01</span> Willingness to learn</div>
+            <div><span>02</span> Problem-solving mindset</div>
+            <div><span>03</span> Creativity and initiative</div>
+            <div><span>04</span> Communication and teamwork</div>
+            <div><span>05</span> Adaptability and persistence</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact-section" id="contact">
+    <div class="container contact-box">
+
+        <p class="eyebrow">06 / GET IN TOUCH</p>
+
+        <h2>Let's create something<br><span>meaningful.</span></h2>
+
+        <p>
+            I'm interested in web development opportunities,
+            professional experience and collaborations in technology.
+        </p>
+
+        <div class="contact-links">
+            <a href="mailto:liamnjoki22@gmail.com">Email Me ↗</a>
+            <a href="tel:+254706130595">Call Me ↗</a>
+        </div>
+
+        <p class="contact-location">
+            Murang'a, Kenya<br>
+            <a href="mailto:liamnjoki22@gmail.com">liamnjoki22@gmail.com</a><br>
+            <a href="tel:+254706130595">0706130595</a>
+        </p>
+
+        <a href="Liam_Njoki_CV.pdf" download class="cv-download">
+            Download My Professional CV ↓
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">L<span>.</span></a>
+
+        <p>Designed and developed with curiosity and purpose.</p>
+
+        <span>© <span id="year"></span> Liam Njoki. All rights reserved.</span>
+
+    </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
